@@ -1,8 +1,8 @@
 # Ruby Tour 🚀
 
 Un recorrido práctico por Ruby organizado en niveles, desde los fundamentos hasta
-la programación orientada a objetos. Cada archivo es una lección independiente
-que puedes ejecutar y modificar.
+temas intermedios y programación orientada a objetos. Cada archivo es una
+lección independiente que puedes ejecutar y modificar.
 
 ## Requisitos
 
@@ -52,6 +52,16 @@ ruby-tour/
 │   ├── 06_composition.rb  #   Composición, estrategias, delegación
 │   └── 07_self.rb         #   self, métodos de clase, factory, encadenamiento
 │
+├── 04_intermediate/       # Temas intermedios
+│   ├── 01_procs.rb        #   Procs: creación, call, closures, &block
+│   ├── 02_lambdas.rb      #   Lambdas: sintaxis, vs Proc, pipeline
+│   ├── 03_splat.rb        #   Splat y double splat: *, **, desestructuración
+│   ├── 04_exceptions.rb   #   Excepciones: rescue, raise, ensure, custom errors
+│   ├── 05_files.rb        #   Archivos: File, Dir, FileUtils, E/S
+│   ├── 06_json.rb         #   JSON: generate, parse, pretty_generate, repositorios
+│   ├── 07_dates.rb        #   Fechas: Time, Date, strftime, cálculos
+│   └── 08_regex.rb        #   Expresiones regulares: match, scan, gsub, grupos
+│
 ├── Gemfile                # Dependencias del proyecto
 ├── Gemfile.lock
 ├── .ruby-version          # Versión de Ruby del proyecto
@@ -65,6 +75,7 @@ ruby-tour/
 | **Principiante** | `01_beginner/01` a `01_beginner/08` | Sintaxis, tipos, control de flujo, métodos |
 | **Colecciones** | `02_collections/01` a `02_collections/06` | Arrays, hashes, symbols, bloques, Enumerable |
 | **POO** | `03_oop/01` a `03_oop/07` | Clases, atributos, encapsulación, herencia, módulos, composición |
+| **Intermedio** | `04_intermediate/01` a `04_intermediate/08` | Procs, lambdas, splat, excepciones, archivos, JSON, fechas, regex |
 
 ## Convenciones del proyecto
 
