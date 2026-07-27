@@ -1,0 +1,21 @@
+# Ruby
+*.gem
+*.rbc
+.bundle
+vendor/bundle
+
+# Ruby LSP
+.ruby-lsp/
+
+# Editor
+.idea/
+*.swp
+*.swo
+*~
+
+# AI tooling
+.atl/
+
+# OS
+.DS_Store
+Thumbs.db
